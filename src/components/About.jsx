@@ -15,11 +15,11 @@ export default function About() {
             className="lg:col-span-6 relative"
           >
             <div className="relative rounded-3xl bg-white p-3 sm:p-4 shadow-lg border border-[#172B4D]/8">
-              <div className="overflow-hidden rounded-2xl aspect-[4/3] bg-[#F1F3F5]">
+              <div className="overflow-hidden rounded-2xl aspect-[16/10] bg-[#F1F3F5]">
                 <img
-                  src="/images/about-store.jpg"
-                  alt="SRI RAAM AGENCY stationery showroom shelves with notebooks, office files, and supplies"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  src="/images/store-hero-bg.jpg"
+                  alt="SRI RAAM AGENCY store interior with reception counter and stationery aisles"
+                  className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
                 />
               </div>
 

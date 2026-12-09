@@ -19,7 +19,7 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState('')
 
   useEffect(() => {
-    const sectionIds = NAV_LINKS.map((link) => link.id)
+    const sectionIds = [...NAV_LINKS.map((link) => link.id), 'contact']
     const observers = []
 
     const handleIntersect = (entries) => {

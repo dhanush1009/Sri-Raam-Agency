@@ -30,7 +30,6 @@ export const NAV_LINKS = [
   { id: 'why-choose-us', label: 'Why Choose Us' },
   { id: 'customers', label: 'Customers' },
   { id: 'team', label: 'Our Team' },
-  { id: 'contact', label: 'Contact' },
 ]
 
 export const PRODUCT_CATEGORIES = [

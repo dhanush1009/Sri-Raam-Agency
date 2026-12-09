@@ -65,7 +65,7 @@ export default function Navbar({ activeSection }) {
           </a>
 
           {/* Desktop Navigation */}
-          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-1">
+          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-2 xl:gap-4">
             {NAV_LINKS.map((link) => {
               const isActive = activeSection === link.id
               return (
@@ -73,7 +73,7 @@ export default function Navbar({ activeSection }) {
                   key={link.id}
                   href={`#${link.id}`}
                   onClick={(e) => handleNavClick(e, link.id)}
-                  className={`relative px-3 py-2 text-sm font-medium rounded-lg transition-colors duration-200 ${
+                  className={`relative px-3.5 py-2 text-sm font-medium rounded-lg whitespace-nowrap transition-colors duration-200 ${
                     isActive
                       ? 'text-[#172B4D] font-semibold'
                       : 'text-[#172B4D]/75 hover:text-[#172B4D] hover:bg-[#172B4D]/5'
@@ -83,7 +83,7 @@ export default function Navbar({ activeSection }) {
                   {isActive && (
                     <motion.span
                       layoutId="activeNavIndicator"
-                      className="absolute inset-x-3 bottom-0.5 h-0.5 rounded-full bg-[#F28C28]"
+                      className="absolute inset-x-3.5 bottom-0.5 h-0.5 rounded-full bg-[#F28C28]"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                     />
                   )}

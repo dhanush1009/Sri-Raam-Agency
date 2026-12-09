@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #172B4D;
+  --color-navy-light: #223B66;
+  --color-navy-dark: #0F1D36;
+  --color-cream: #F8F5EF;
+  --color-cream-dark: #EFE9DC;
+  --color-orange: #F28C28;
+  --color-orange-hover: #DF7B17;
+  --color-light-grey: #F1F3F5;
+
+  --font-heading: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-body);
+    color: #172B4D;
+    background-color: #F8F5EF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: #172B4D;
+  }
+}
+
+/* Custom subtle paper texture feel for cream sections */
+.paper-surface {
+  background-color: #F8F5EF;
+  background-image: radial-gradient(rgba(23, 43, 77, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}

@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react'
 import {
   Phone,
+  Mail,
   MapPin,
+  Navigation,
   MessageCircle,
   Send,
   CheckCircle2,
@@ -9,6 +11,7 @@ import {
 } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { BRAND, getWhatsAppUrl } from '../data/siteData'
+import BrandLogo from './BrandLogo'
 
 const INITIAL_FORM = {
   fullName: '',
@@ -89,7 +92,10 @@ export default function Contact({ selectedCategory }) {
   }
 
   return (
-    <section id="contact" className="py-16 sm:py-20 lg:py-24 bg-white">
+    <section
+      id="contact"
+      className="py-16 sm:py-20 lg:py-24 bg-[#F8F5EF] border-t border-[#172B4D]/8"
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -102,10 +108,11 @@ export default function Contact({ selectedCategory }) {
             Get In Touch
           </span>
           <h2 className="mt-2 font-[Poppins] text-3xl sm:text-4xl font-bold tracking-tight text-[#172B4D]">
-            Let&apos;s Connect With Us
+            Contact Sri Raam Agency
           </h2>
           <p className="mt-3 text-base sm:text-lg text-[#172B4D]/75">
-            Looking for quality stationery supplies? Get in touch with us today.
+            Reach out for wholesale pricing, school and corporate supply orders,
+            or counter product availability.
           </p>
         </motion.div>
 
@@ -120,13 +127,8 @@ export default function Contact({ selectedCategory }) {
           >
             <div className="space-y-7">
               <div>
-                <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#F28C28]">
-                  Wholesale &amp; Retail
-                </span>
-                <h3 className="mt-3 font-[Poppins] text-2xl font-bold text-white">
-                  {BRAND.name}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/75">
+                <BrandLogo variant="dark" size="md" />
+                <p className="mt-4 text-sm leading-relaxed text-white/80">
                   {BRAND.tagline}
                 </p>
               </div>
@@ -155,6 +157,24 @@ export default function Contact({ selectedCategory }) {
                   </div>
                 </div>
 
+                {/* Email Address */}
+                <div className="flex items-start gap-4">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F28C28]">
+                    <Mail className="h-5 w-5" />
+                  </span>
+                  <div className="min-w-0">
+                    <div className="text-xs font-semibold uppercase tracking-wider text-white/65">
+                      Email
+                    </div>
+                    <a
+                      href={BRAND.emailHref}
+                      className="mt-1 inline-block break-all text-sm sm:text-base font-semibold text-white transition-colors hover:text-[#F28C28]"
+                    >
+                      {BRAND.email}
+                    </a>
+                  </div>
+                </div>
+
                 {/* Address */}
                 <div className="flex items-start gap-4">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F28C28]">
@@ -171,6 +191,15 @@ export default function Contact({ selectedCategory }) {
                         </span>
                       ))}
                     </address>
+                    <a
+                      href={BRAND.mapsDirectionsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[#F28C28] hover:underline"
+                    >
+                      <Navigation className="h-3.5 w-3.5" />
+                      <span>Get Directions on Google Maps</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -195,7 +224,7 @@ export default function Contact({ selectedCategory }) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-7 rounded-3xl border border-[#172B4D]/10 bg-[#F8F5EF]/70 p-7 sm:p-9 shadow-sm"
+            className="lg:col-span-7 rounded-3xl border border-[#172B4D]/10 bg-white p-7 sm:p-9 shadow-sm"
           >
             <form onSubmit={handleSubmit} noValidate className="space-y-5">
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -213,7 +242,7 @@ export default function Contact({ selectedCategory }) {
                     value={form.fullName}
                     onChange={(e) => handleChange('fullName', e.target.value)}
                     placeholder="Enter your full name"
-                    className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
                       errors.fullName
                         ? 'border-red-500 focus:ring-red-200'
                         : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
@@ -241,7 +270,7 @@ export default function Contact({ selectedCategory }) {
                     value={form.phone}
                     onChange={(e) => handleChange('phone', e.target.value)}
                     placeholder="Enter 10-digit phone number"
-                    className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
                       errors.phone
                         ? 'border-red-500 focus:ring-red-200'
                         : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
@@ -271,7 +300,7 @@ export default function Contact({ selectedCategory }) {
                     value={form.email}
                     onChange={(e) => handleChange('email', e.target.value)}
                     placeholder="you@example.com"
-                    className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${
+                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
                       errors.email
                         ? 'border-red-500 focus:ring-red-200'
                         : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
@@ -297,10 +326,12 @@ export default function Contact({ selectedCategory }) {
                     name="enquiryType"
                     value={form.enquiryType}
                     onChange={(e) => handleChange('enquiryType', e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-[#172B4D]/15 bg-white px-4 py-3 text-sm text-[#172B4D] focus:border-[#F28C28] focus:outline-none focus:ring-2 focus:ring-[#F28C28]/20"
+                    className="mt-1.5 w-full rounded-xl border border-[#172B4D]/15 bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] focus:bg-white focus:border-[#F28C28] focus:outline-none focus:ring-2 focus:ring-[#F28C28]/20"
                   >
                     <option value="Wholesale">Wholesale</option>
                     <option value="Retail">Retail</option>
+                    <option value="Company / Custom Stationery">Company / Custom Stationery</option>
+                    <option value="Own-Brand Notebooks">Own-Brand Notebooks</option>
                     <option value="General">General</option>
                   </select>
                 </div>
@@ -320,7 +351,7 @@ export default function Contact({ selectedCategory }) {
                   value={form.message}
                   onChange={(e) => handleChange('message', e.target.value)}
                   placeholder="Tell us about the stationery items or quantities you need..."
-                  className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${
+                  className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
                     errors.message
                       ? 'border-red-500 focus:ring-red-200'
                       : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'

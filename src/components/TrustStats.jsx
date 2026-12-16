@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Calendar, Building2, ShoppingBag, Layers } from 'lucide-react'
+import { History, Boxes, Building2, ClipboardCheck } from 'lucide-react'
 import { motion, useInView } from 'framer-motion'
 
 function AnimatedYear({ target = 1982 }) {
@@ -10,7 +10,7 @@ function AnimatedYear({ target = 1982 }) {
   useEffect(() => {
     if (!isInView) return
     const start = 1940
-    const duration = 900
+    const duration = 850
     const startTime = performance.now()
     let frameId
 
@@ -31,67 +31,83 @@ function AnimatedYear({ target = 1982 }) {
   return <span ref={ref}>{value}</span>
 }
 
-const STATS = [
+const HIGHLIGHTS = [
   {
-    key: 'established',
-    value: '1982',
+    key: 'heritage',
+    titlePrefix: 'Since ',
     isAnimatedYear: true,
-    label: 'Established Year',
-    icon: Calendar,
+    subtitle: '40+ Years of Stationery Expertise',
+    detail: 'Serving Hosur schools, industries, and families for over four decades.',
+    icon: History,
   },
   {
-    key: 'wholesale',
-    value: 'Wholesale',
+    key: 'wholesale-retail',
+    title: 'Wholesale & Retail',
     isAnimatedYear: false,
-    label: 'Business Supply',
+    subtitle: 'Flexible Order Quantities',
+    detail: 'Bulk carton pricing for institutions and counter sales for everyday buyers.',
+    icon: Boxes,
+  },
+  {
+    key: 'company-solutions',
+    title: 'Custom & Bulk',
+    isAnimatedYear: false,
+    subtitle: 'Company Stationery Solutions',
+    detail: 'Envelopes, bill books, folders, and tailored workplace supply replenishment.',
     icon: Building2,
   },
   {
-    key: 'retail',
-    value: 'Retail',
+    key: 'availability',
+    title: '8+ Categories',
     isAnimatedYear: false,
-    label: 'Individual Customers',
-    icon: ShoppingBag,
-  },
-  {
-    key: 'varieties',
-    value: 'All Varieties',
-    isAnimatedYear: false,
-    label: 'Stationery Products',
-    icon: Layers,
+    subtitle: 'Wide Ready-Stock Availability',
+    detail: 'Notebooks, paper reams, writing instruments, art supplies, and office tools.',
+    icon: ClipboardCheck,
   },
 ]
 
 export default function TrustStats() {
   return (
     <section
-      aria-label="Business Experience and Trust Highlights"
+      aria-label="Business Strengths and Highlights"
       className="bg-white py-12 border-y border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {STATS.map((item, idx) => {
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {HIGHLIGHTS.map((item, idx) => {
             const Icon = item.icon
             return (
               <motion.div
                 key={item.key}
-                initial={{ opacity: 0, y: 18 }}
+                initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="group flex items-center gap-4 rounded-2xl border border-[#172B4D]/8 bg-[#F8F5EF]/70 p-6 transition-all duration-300 hover:bg-white hover:shadow-md hover:border-[#F28C28]/40"
+                transition={{ duration: 0.4, delay: idx * 0.07 }}
+                className="group flex flex-col justify-between rounded-2xl border border-[#172B4D]/8 bg-[#F8F5EF]/65 p-5 sm:p-6 transition-all duration-300 hover:bg-white hover:shadow-md hover:border-[#F28C28]/40"
               >
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-[#172B4D] text-[#F28C28] transition-transform duration-300 group-hover:scale-105">
-                  <Icon className="h-6 w-6" strokeWidth={1.9} />
-                </div>
-                <div>
-                  <div className="font-[Poppins] text-2xl font-bold text-[#172B4D] tracking-tight">
-                    {item.isAnimatedYear ? <AnimatedYear target={1982} /> : item.value}
+                <div className="flex items-start gap-3.5">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#172B4D] text-[#F28C28] transition-transform duration-300 group-hover:scale-105">
+                    <Icon className="h-5 w-5" strokeWidth={1.85} />
                   </div>
-                  <div className="mt-0.5 text-sm font-medium text-[#172B4D]/70">
-                    {item.label}
+                  <div>
+                    <div className="font-[Poppins] text-lg sm:text-xl font-bold text-[#172B4D] tracking-tight leading-snug">
+                      {item.isAnimatedYear ? (
+                        <>
+                          {item.titlePrefix}
+                          <AnimatedYear target={1982} />
+                        </>
+                      ) : (
+                        item.title
+                      )}
+                    </div>
+                    <div className="text-xs font-semibold uppercase tracking-wider text-[#F28C28] mt-0.5">
+                      {item.subtitle}
+                    </div>
                   </div>
                 </div>
+                <p className="mt-3 text-sm leading-relaxed text-[#172B4D]/75">
+                  {item.detail}
+                </p>
               </motion.div>
             )
           })}

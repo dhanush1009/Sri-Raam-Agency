@@ -1,29 +1,36 @@
-import { Award, Layers, Store, ShieldCheck } from 'lucide-react'
+import { History, Layers, Store, Handshake, Users } from 'lucide-react'
 import { motion } from 'framer-motion'
 
 const FEATURES = [
   {
-    title: 'Trusted Experience',
-    description: 'Serving customers since 1982.',
-    icon: Award,
+    title: 'Over Four Decades of Experience',
+    description:
+      'Operating in Hosur since 1982, bringing long-standing market knowledge and steady product sourcing.',
+    icon: History,
   },
   {
-    title: 'Wide Product Range',
+    title: 'Extensive Product Collection',
     description:
-      'School, company, office stationery, paper products and notebooks.',
+      'A comprehensive assortment covering school supplies, office utilities, paper reams, notebooks, and company stationery.',
     icon: Layers,
   },
   {
-    title: 'Wholesale & Retail',
+    title: 'Wholesale & Retail Solutions',
     description:
-      'Solutions for both bulk buyers and individual customers.',
+      'Flexible ordering for bulk institutional procurement as well as everyday single-item counter purchases.',
     icon: Store,
   },
   {
-    title: 'Quality & Reliable Service',
+    title: 'Reliable Customer Service',
     description:
-      'Focused on quality products, competitive pricing and dependable service.',
-    icon: ShieldCheck,
+      'Attentive counter assistance to help buyers choose the right formats, sizes, and quantities without guesswork.',
+    icon: Handshake,
+  },
+  {
+    title: 'Diverse Customer Base',
+    description:
+      'Experienced in fulfilling varied requirements for educational institutions, corporate offices, resellers, and households.',
+    icon: Users,
   },
 ]
 
@@ -31,7 +38,7 @@ export default function WhyChooseUs() {
   return (
     <section
       id="why-choose-us"
-      className="py-16 sm:py-20 lg:py-24 bg-[#F8F5EF]"
+      className="py-16 sm:py-20 lg:py-24 bg-white"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -42,27 +49,31 @@ export default function WhyChooseUs() {
           className="mx-auto max-w-2xl text-center"
         >
           <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#F28C28]">
-            Our Commitment
+            Our Advantages
           </span>
           <h2 className="mt-2 font-[Poppins] text-3xl sm:text-4xl font-bold tracking-tight text-[#172B4D]">
-            Why Customers Choose Sri Raam Agency
+            Why Choose Sri Raam Agency?
           </h2>
+          <p className="mt-3 text-base sm:text-lg text-[#172B4D]/75">
+            Practical stationery supply built around availability, variety, and
+            personal service.
+          </p>
         </motion.div>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 flex flex-wrap justify-center gap-6">
           {FEATURES.map((feature, idx) => {
             const Icon = feature.icon
             return (
               <motion.div
                 key={feature.title}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 18 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="group rounded-2xl border border-[#172B4D]/8 bg-white p-7 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lg hover:border-[#F28C28]/40"
+                transition={{ duration: 0.45, delay: idx * 0.07 }}
+                className="group w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl border border-[#172B4D]/10 bg-[#F8F5EF]/60 p-7 shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg hover:border-[#F28C28]/45"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#F8F5EF] text-[#172B4D] transition-all duration-300 group-hover:bg-[#F28C28] group-hover:text-white group-hover:scale-105">
-                  <Icon className="h-6 w-6" strokeWidth={1.75} />
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#172B4D] text-[#F28C28] transition-all duration-300 group-hover:bg-[#F28C28] group-hover:text-white group-hover:scale-105">
+                  <Icon className="h-6 w-6" strokeWidth={1.8} />
                 </div>
 
                 <h3 className="mt-5 font-[Poppins] text-lg font-bold text-[#172B4D]">

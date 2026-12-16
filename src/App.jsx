@@ -5,6 +5,7 @@ import Hero from './components/Hero'
 import TrustStats from './components/TrustStats'
 import About from './components/About'
 import ProductCategories from './components/ProductCategories'
+import OwnNotebooks from './components/OwnNotebooks'
 import WhyChooseUs from './components/WhyChooseUs'
 import Customers from './components/Customers'
 import Team from './components/Team'
@@ -57,6 +58,7 @@ export default function App() {
         <TrustStats />
         <About />
         <ProductCategories onSelectCategory={setSelectedCategory} />
+        <OwnNotebooks />
         <WhyChooseUs />
         <Customers />
         <Team />

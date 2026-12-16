@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react'
-import { Menu, X, PenTool, Phone } from 'lucide-react'
+import { Menu, X, Phone, Mail } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { BRAND, NAV_LINKS } from '../data/siteData'
+import BrandLogo from './BrandLogo'
 
 export default function Navbar({ activeSection }) {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -43,29 +44,26 @@ export default function Navbar({ activeSection }) {
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between gap-4">
+        <div className="flex h-20 items-center justify-between gap-3">
           {/* Brand Logo */}
           <a
             href="#home"
             onClick={(e) => handleNavClick(e, 'home')}
-            className="group flex items-center gap-3 focus:outline-none"
+            className="group shrink-0 focus:outline-none rounded-xl focus-visible:ring-2 focus-visible:ring-[#F28C28]"
             aria-label="SRI RAAM AGENCY Home"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#172B4D] text-[#F28C28] shadow-sm transition-transform duration-300 group-hover:scale-105">
-              <PenTool className="h-5 w-5" strokeWidth={2.2} />
-            </span>
-            <span className="flex flex-col">
-              <span className="font-[Poppins] text-lg sm:text-xl font-bold tracking-tight text-[#172B4D] leading-none">
-                SRI RAAM <span className="text-[#F28C28]">AGENCY</span>
-              </span>
-              <span className="mt-1 text-[11px] font-medium uppercase tracking-[0.16em] text-[#172B4D]/65 leading-none">
-                Since 1982
-              </span>
-            </span>
+            <BrandLogo
+              variant="light"
+              size="md"
+              className="transition-transform duration-300 group-hover:scale-[1.01]"
+            />
           </a>
 
           {/* Desktop Navigation */}
-          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-2 xl:gap-4">
+          <nav
+            aria-label="Primary Navigation"
+            className="hidden lg:flex items-center gap-0.5 xl:gap-1.5"
+          >
             {NAV_LINKS.map((link) => {
               const isActive = activeSection === link.id
               return (
@@ -73,7 +71,7 @@ export default function Navbar({ activeSection }) {
                   key={link.id}
                   href={`#${link.id}`}
                   onClick={(e) => handleNavClick(e, link.id)}
-                  className={`relative px-3.5 py-2 text-sm font-medium rounded-lg whitespace-nowrap transition-colors duration-200 ${
+                  className={`relative px-2.5 xl:px-3.5 py-2 text-[13.5px] xl:text-sm font-medium rounded-lg whitespace-nowrap transition-colors duration-200 ${
                     isActive
                       ? 'text-[#172B4D] font-semibold'
                       : 'text-[#172B4D]/75 hover:text-[#172B4D] hover:bg-[#172B4D]/5'
@@ -83,7 +81,7 @@ export default function Navbar({ activeSection }) {
                   {isActive && (
                     <motion.span
                       layoutId="activeNavIndicator"
-                      className="absolute inset-x-3.5 bottom-0.5 h-0.5 rounded-full bg-[#F28C28]"
+                      className="absolute inset-x-2.5 xl:inset-x-3.5 bottom-0.5 h-0.5 rounded-full bg-[#F28C28]"
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                     />
                   )}
@@ -92,12 +90,12 @@ export default function Navbar({ activeSection }) {
             })}
           </nav>
 
-          {/* Highlighted Contact Us CTA & Mobile Toggle */}
-          <div className="flex items-center gap-3">
+          {/* Contact Us CTA & Mobile Toggle */}
+          <div className="flex items-center gap-2.5 shrink-0">
             <a
               href="#contact"
               onClick={(e) => handleNavClick(e, 'contact')}
-              className="hidden sm:inline-flex items-center gap-2 rounded-xl bg-[#F28C28] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-[#DF7B17] hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F28C28]"
+              className="hidden sm:inline-flex items-center gap-2 rounded-xl bg-[#F28C28] px-4 xl:px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-[#DF7B17] hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F28C28]"
             >
               <Phone className="h-4 w-4" />
               <span>Contact Us</span>
@@ -168,16 +166,24 @@ export default function Navbar({ activeSection }) {
                   <Phone className="h-4 w-4" />
                   <span>Contact Us</span>
                 </a>
-                <div className="flex items-center justify-center gap-4 text-xs text-[#172B4D]/70 pt-1">
+                <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-[#172B4D]/75 pt-1">
                   {BRAND.phones.map((p) => (
                     <a
                       key={p.display}
                       href={p.href}
-                      className="font-medium hover:text-[#F28C28] transition-colors"
+                      className="inline-flex items-center gap-1 font-medium hover:text-[#F28C28] transition-colors"
                     >
-                      {p.display}
+                      <Phone className="h-3.5 w-3.5 text-[#F28C28]" />
+                      <span>{p.display}</span>
                     </a>
                   ))}
+                  <a
+                    href={BRAND.emailHref}
+                    className="inline-flex items-center gap-1 font-medium hover:text-[#F28C28] transition-colors"
+                  >
+                    <Mail className="h-3.5 w-3.5 text-[#F28C28]" />
+                    <span>{BRAND.email}</span>
+                  </a>
                 </div>
               </div>
             </motion.nav>

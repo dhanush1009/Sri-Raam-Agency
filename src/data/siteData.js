@@ -55,128 +55,88 @@ export const PRODUCT_CATEGORIES = [
     title: 'School Stationery',
     summary:
       'Classroom essentials, geometry sets, exam boards, and daily learning supplies for students.',
+    details:
+      'We stock mathematical geometry boxes, graph and practical books, drawing books, pencils, sharpeners, erasers, rulers, exam pads, pencil pouches, book covers, and school labels suitable for both individual students and bulk school orders.',
     image: '/images/cat-school.jpg',
     alt: 'School stationery including coloured pencils, gel pens, erasers, rulers, and geometry sets',
     iconName: 'GraduationCap',
-    varieties: [
-      'Geometry & Mathematical Instrument Boxes',
-      'Graph Books, Practical Books & Drawing Books',
-      'Pencils, Sharpeners, Erasers & Scales',
-      'Exam Pads, Slates & Pencil Pouches',
-      'School Labels, Book Covers & Adhesive Tapes',
-    ],
   },
   {
     id: 'office-stationery',
     title: 'Office Stationery',
     summary:
       'Filing systems, desk organizers, fasteners, and daily utility items for productive workplaces.',
+    details:
+      'Available items include box files, lever arch and stick files, staplers, punching machines, binder clips, sticky notes, desk organizers, attendance registers, voucher pads, stamp pads, adhesives, and packaging tapes for smooth day-to-day office operations.',
     image: '/images/cat-office.jpg',
     alt: 'Office stationery including lever arch files, metal stapler, binder clips, sticky notes, and desk organizers',
     iconName: 'Briefcase',
-    varieties: [
-      'Box Files, Lever Arch Files & Stick Files',
-      'Staplers, Pin Removers, Punching Machines & Clips',
-      'Sticky Notes, Desk Organizers & Scissors',
-      'Register Books, Attendance Registers & Voucher Pads',
-      'Stamp Pads, Ink, Glue & Packaging Tapes',
-    ],
   },
   {
     id: 'company-stationery',
     title: 'Company Stationery',
     summary:
       'Commercial stationery and bulk institutional supplies tailored for offices, factories, and businesses.',
+    details:
+      'Designed for corporate offices and industrial establishments, covering official and cloth-lined envelopes, presentation folders, document sleeves, bill and invoice books, delivery challan books, conference pads, and customized bulk desk kits.',
     image: '/images/cat-company.jpg',
     alt: 'Company stationery featuring letterheads, business envelopes, presentation folders, and executive pens',
     iconName: 'Building2',
-    varieties: [
-      'Official Envelopes, Cloth-Lined & Window Covers',
-      'Presentation Folders, Document Sleeves & Portfolios',
-      'Bill Books, Invoice Books & Delivery Challan Books',
-      'Bulk Corporate Desk Kits & Custom Supply Orders',
-      'Conference Pads, Spiral Writing Pads & Index Dividers',
-    ],
   },
   {
     id: 'paper-products',
     title: 'Paper Products',
     summary:
       'Copier sheets, printing papers, chart sheets, and specialty papers in multiple sizes and grades.',
+    details:
+      'Includes A4, A3, and legal copier paper reams, ruled and unruled assignment sheets, pastel colour papers, chart papers, card sheets, carbon papers, thermal billing rolls, and project drawing sheets in retail packs or wholesale bundles.',
     image: '/images/cat-paper.jpg',
     alt: 'Paper products featuring white A4 copier paper reams and assorted pastel colour sheets',
     iconName: 'FileSpreadsheet',
-    varieties: [
-      'A4, A3 & Legal Copier / Printing Paper Reams',
-      'Ruled & Unruled Assignment Sheets',
-      'Colour Papers, Chart Papers & Card Sheets',
-      'Carbon Papers, Thermal Rolls & Ruled Sheets',
-      'Drawing Sheets & Project Paper Packs',
-    ],
   },
   {
     id: 'notebooks',
     title: 'Notebooks',
     summary:
       'Long-size books, bound registers, spiral pads, and our own-brand notebook range in multiple rulings.',
+    details:
+      'Offered in single-ruled, four-ruled, unruled, and square-grid formats across king-size, long-size, spiral-bound, and hardcover registers, including account ledgers, practical observation books, and Sri Raam Agency own-brand notebooks.',
     image: '/images/cat-notebooks.jpg',
     alt: 'Assorted bound notebooks, spiral notebooks, and long-size registers',
     iconName: 'BookOpenText',
-    varieties: [
-      'Single-Ruled, Four-Ruled, Unruled & Square-Grid Notebooks',
-      'King-Size & Long-Size Student Notebooks',
-      'Hardbound Account Registers & Ledgers',
-      'Spiral Notebooks & Wire-Bound Writing Pads',
-      'Practical Observation Books & Composition Books',
-    ],
   },
   {
     id: 'writing-instruments',
     title: 'Writing Instruments',
     summary:
       'Smooth-writing pens, markers, highlighters, and pencils stocked in retail packs and wholesale boxes.',
-    image: null,
-    alt: 'Writing instruments collection',
+    details:
+      'Covers everyday ballpoint, gel, and rollerball pens in blue, black, and red inks, along with permanent and whiteboard markers, fluorescent highlighters, fineliners, wooden and mechanical pencils, lead refills, and correction pens.',
+    image: '/images/cat-writing.jpg',
+    alt: 'Writing instruments including blue and black gel pens, metallic rollerball pen, permanent markers, yellow highlighters, and wooden pencils',
     iconName: 'PenTool',
-    varieties: [
-      'Ballpoint, Gel & Rollerball Pens (Blue, Black, Red)',
-      'Permanent Markers, Whiteboard Markers & Refill Inks',
-      'Fluorescent Highlighters & Fineliner Pens',
-      'Wooden & Mechanical Pencils with Lead Refills',
-      'Correction Pens, Correction Tapes & Sign Pens',
-    ],
   },
   {
     id: 'art-craft',
     title: 'Art and Craft Supplies',
     summary:
       'Colouring mediums, craft boards, and creative materials for school projects and hobby work.',
-    image: null,
-    alt: 'Art and craft supplies collection',
+    details:
+      'Stocked with colour pencils, wax crayons, oil pastels, watercolour cakes, poster colours, paint brushes, origami and glitter sheets, foam boards, craft scissors, glue sticks, sketch books, and modelling clay for classroom and studio projects.',
+    image: '/images/cat-art-craft.jpg',
+    alt: 'Art and craft supplies including coloured pencils, wax crayons, watercolour palette, brushes, origami sheets, glue stick, and scissors',
     iconName: 'Palette',
-    varieties: [
-      'Colour Pencils, Wax Crayons & Oil Pastels',
-      'Watercolour Cakes, Poster Colours & Paint Brushes',
-      'Origami Sheets, Glitter Sheets & Foam Boards',
-      'Craft Scissors, PVA Glue, Glue Sticks & Tapes',
-      'Sketch Books, Drawing Pads & Clay Sets',
-    ],
   },
   {
     id: 'other-stationery',
     title: 'Other Stationery Products',
     summary:
       'Everyday accessories, boards, calculators, and utility stationery for schools, shops, and offices.',
-    image: null,
-    alt: 'Additional stationery accessories and utility products',
+    details:
+      'Includes classroom and office whiteboards, pin boards, dusters, desk calculators, ID card holders and lanyards, cash boxes, numbering machines, rubber bands, packing twine, and seasonal utility stationery.',
+    image: '/images/cat-other.jpg',
+    alt: 'Everyday utility stationery including desk calculator, whiteboard with marker and duster, ID card holder with lanyard, kraft tape, and rubber bands',
     iconName: 'PackageCheck',
-    varieties: [
-      'Whiteboards, Pin Boards, Dusters & Magnets',
-      'Calculators, Rubber Bands & Packing Twine',
-      'ID Card Holders, Lanyards & Badge Clips',
-      'Cash Boxes, Ink Pads & Numbering Machines',
-      'Seasonal School & Office Utility Accessories',
-    ],
   },
 ]
 

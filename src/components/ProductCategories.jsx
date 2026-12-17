@@ -4,7 +4,6 @@ import {
   BookOpenText,
   Briefcase,
   Building2,
-  Check,
   ChevronDown,
   FileSpreadsheet,
   GraduationCap,
@@ -137,14 +136,9 @@ export default function ProductCategories({ onSelectCategory }) {
 
                   {/* Category Title & Summary */}
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="font-[Poppins] text-lg sm:text-xl font-bold text-[#172B4D] leading-snug">
-                        {category.title}
-                      </h3>
-                      <span className="inline-flex items-center rounded-full bg-[#172B4D]/8 px-2.5 py-0.5 text-[11px] font-semibold text-[#172B4D]/75">
-                        {category.varieties.length} varieties
-                      </span>
-                    </div>
+                    <h3 className="font-[Poppins] text-lg sm:text-xl font-bold text-[#172B4D] leading-snug">
+                      {category.title}
+                    </h3>
                     <p className="mt-1 text-xs sm:text-sm leading-relaxed text-[#172B4D]/75 line-clamp-2">
                       {category.summary}
                     </p>
@@ -174,22 +168,9 @@ export default function ProductCategories({ onSelectCategory }) {
                       className="overflow-hidden"
                     >
                       <div className="border-t border-[#172B4D]/10 bg-[#F8F5EF]/45 px-4 pb-5 pt-4 sm:px-5">
-                        <div className="text-xs font-bold uppercase tracking-wider text-[#172B4D]/60">
-                          Available Varieties
-                        </div>
-                        <ul className="mt-3 space-y-2">
-                          {category.varieties.map((item) => (
-                            <li
-                              key={item}
-                              className="flex items-start gap-2.5 rounded-xl bg-white px-3.5 py-2.5 text-sm text-[#172B4D] border border-[#172B4D]/8"
-                            >
-                              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#F28C28]/15 text-[#DF7B17]">
-                                <Check className="h-3.5 w-3.5" strokeWidth={2.5} />
-                              </span>
-                              <span>{item}</span>
-                            </li>
-                          ))}
-                        </ul>
+                        <p className="rounded-xl border border-[#172B4D]/8 bg-white px-4 py-3.5 text-sm leading-relaxed text-[#172B4D]/85">
+                          {category.details}
+                        </p>
 
                         <div className="mt-4 flex flex-wrap items-center gap-3 pt-1">
                           <button

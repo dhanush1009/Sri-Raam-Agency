@@ -6,7 +6,7 @@ export default function GoogleMap() {
   return (
     <section
       aria-label="Store Location Map"
-      className="py-14 sm:py-16 bg-white border-t border-[#172B4D]/8"
+      className="py-9 sm:py-11 bg-white border-t border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -16,7 +16,7 @@ export default function GoogleMap() {
           transition={{ duration: 0.5 }}
           className="overflow-hidden rounded-3xl border border-[#172B4D]/10 bg-[#F8F5EF]/40 shadow-md"
         >
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#172B4D]/10 bg-white px-6 py-5 sm:px-8">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#172B4D]/10 bg-white px-5 py-4 sm:px-6">
             <div className="flex items-start gap-3.5">
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F28C28]/15 text-[#F28C28]">
                 <MapPin className="h-5 w-5" />
@@ -54,7 +54,7 @@ export default function GoogleMap() {
             </div>
           </div>
 
-          <div className="relative h-80 sm:h-96 w-full bg-[#F1F3F5]">
+          <div className="relative h-72 sm:h-80 w-full bg-[#F1F3F5]">
             <iframe
               title="SRI RAAM AGENCY Store Location on Google Maps"
               src={BRAND.mapsEmbedUrl}

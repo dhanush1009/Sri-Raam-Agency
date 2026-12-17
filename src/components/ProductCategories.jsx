@@ -56,7 +56,7 @@ export default function ProductCategories({ onSelectCategory }) {
   }
 
   return (
-    <section id="products" className="py-16 sm:py-20 lg:py-24 bg-white">
+    <section id="products" className="py-10 sm:py-12 lg:py-14 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -85,14 +85,13 @@ export default function ProductCategories({ onSelectCategory }) {
           >
             <span>{allExpanded ? 'Collapse All Categories' : 'Expand All Categories'}</span>
             <ChevronDown
-              className={`h-4 w-4 transition-transform duration-300 ${
-                allExpanded ? 'rotate-180 text-[#F28C28]' : ''
-              }`}
+              className={`h-4 w-4 transition-transform duration-300 ${allExpanded ? 'rotate-180 text-[#F28C28]' : ''
+                }`}
             />
           </button>
         </motion.div>
 
-        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 items-start">
+        <div className="mt-7 grid grid-cols-1 gap-4 md:grid-cols-2 items-start">
           {PRODUCT_CATEGORIES.map((category, idx) => {
             const isExpanded = expandedIds.includes(category.id)
             const Icon = CATEGORY_ICONS[category.iconName] || PackageCheck
@@ -105,11 +104,10 @@ export default function ProductCategories({ onSelectCategory }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.12 }}
                 transition={{ duration: 0.4, delay: Math.min(idx * 0.04, 0.25) }}
-                className={`overflow-hidden rounded-2xl border transition-all duration-300 ${
-                  isExpanded
-                    ? 'border-[#F28C28]/50 bg-white shadow-md'
-                    : 'border-[#172B4D]/10 bg-[#F8F5EF]/55 shadow-2xs hover:border-[#172B4D]/25 hover:bg-white'
-                }`}
+                className={`overflow-hidden rounded-2xl border transition-all duration-300 ${isExpanded
+                  ? 'border-[#F28C28]/50 bg-white shadow-md'
+                  : 'border-[#172B4D]/10 bg-[#F8F5EF]/55 shadow-2xs hover:border-[#172B4D]/25 hover:bg-white'
+                  }`}
               >
                 <button
                   type="button"
@@ -147,11 +145,10 @@ export default function ProductCategories({ onSelectCategory }) {
                   {/* Dropdown Arrow Indicator */}
                   <span
                     aria-hidden="true"
-                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
-                      isExpanded
-                        ? 'border-[#F28C28] bg-[#F28C28] text-white rotate-180'
-                        : 'border-[#172B4D]/15 bg-white text-[#172B4D]'
-                    }`}
+                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${isExpanded
+                      ? 'border-[#F28C28] bg-[#F28C28] text-white rotate-180'
+                      : 'border-[#172B4D]/15 bg-white text-[#172B4D]'
+                      }`}
                   >
                     <ChevronDown className="h-4 w-4" strokeWidth={2.25} />
                   </span>

@@ -13,9 +13,9 @@ const ABOUT_HIGHLIGHTS = [
 
 export default function About() {
   return (
-    <section id="about" className="py-16 sm:py-20 lg:py-24 bg-[#F8F5EF]">
+    <section id="about" className="py-10 sm:py-12 lg:py-14 bg-[#F8F5EF]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left: Actual Store Photograph or Clearly Identified Placeholder */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -79,7 +79,7 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-6 space-y-5"
+            className="lg:col-span-6 space-y-4"
           >
             <span className="inline-block text-xs font-bold uppercase tracking-[0.16em] text-[#F28C28]">
               Our Heritage &amp; Business

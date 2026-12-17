@@ -36,32 +36,36 @@ const HIGHLIGHTS = [
     key: 'heritage',
     titlePrefix: 'Since ',
     isAnimatedYear: true,
-    subtitle: '40+ Years of Stationery Expertise',
-    detail: 'Serving Hosur schools, industries, and families for over four decades.',
+    subtitle: '40+ Years in Hosur',
+    detail:
+      'Established stationery supplier serving local schools, businesses, and families.',
     icon: History,
   },
   {
     key: 'wholesale-retail',
     title: 'Wholesale & Retail',
     isAnimatedYear: false,
-    subtitle: 'Flexible Order Quantities',
-    detail: 'Bulk carton pricing for institutions and counter sales for everyday buyers.',
+    subtitle: 'Flexible Order Volumes',
+    detail:
+      'Bulk carton pricing for institutions alongside single-item counter purchases.',
     icon: Boxes,
   },
   {
     key: 'company-solutions',
     title: 'Custom & Bulk',
     isAnimatedYear: false,
-    subtitle: 'Company Stationery Solutions',
-    detail: 'Envelopes, bill books, folders, and tailored workplace supply replenishment.',
+    subtitle: 'Company Stationery',
+    detail:
+      'Envelopes, bill books, folders, and tailored workplace supply replenishment.',
     icon: Building2,
   },
   {
     key: 'availability',
     title: '8+ Categories',
     isAnimatedYear: false,
-    subtitle: 'Wide Ready-Stock Availability',
-    detail: 'Notebooks, paper reams, writing instruments, art supplies, and office tools.',
+    subtitle: 'Ready-Stock Selection',
+    detail:
+      'Notebooks, copier paper, writing tools, art supplies, and office essentials.',
     icon: ClipboardCheck,
   },
 ]
@@ -70,10 +74,10 @@ export default function TrustStats() {
   return (
     <section
       aria-label="Business Strengths and Highlights"
-      className="bg-white py-12 border-y border-[#172B4D]/8"
+      className="bg-white py-8 sm:py-9 border-y border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {HIGHLIGHTS.map((item, idx) => {
             const Icon = item.icon
             return (
@@ -83,29 +87,29 @@ export default function TrustStats() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.4, delay: idx * 0.07 }}
-                className="group flex flex-col justify-between rounded-2xl border border-[#172B4D]/8 bg-[#F8F5EF]/65 p-5 sm:p-6 transition-all duration-300 hover:bg-white hover:shadow-md hover:border-[#F28C28]/40"
+                className="group flex flex-col rounded-2xl border border-[#172B4D]/10 bg-[#F8F5EF]/65 p-4 sm:p-5 transition-all duration-300 hover:bg-white hover:shadow-md hover:border-[#F28C28]/45"
               >
-                <div className="flex items-start gap-3.5">
+                <div className="flex items-center gap-3.5">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#172B4D] text-[#F28C28] transition-transform duration-300 group-hover:scale-105">
                     <Icon className="h-5 w-5" strokeWidth={1.85} />
                   </div>
-                  <div>
-                    <div className="font-[Poppins] text-lg sm:text-xl font-bold text-[#172B4D] tracking-tight leading-snug">
-                      {item.isAnimatedYear ? (
-                        <>
-                          {item.titlePrefix}
-                          <AnimatedYear target={1982} />
-                        </>
-                      ) : (
-                        item.title
-                      )}
-                    </div>
-                    <div className="text-xs font-semibold uppercase tracking-wider text-[#F28C28] mt-0.5">
-                      {item.subtitle}
-                    </div>
-                  </div>
+                  <h3 className="font-[Poppins] text-[17px] xl:text-[18px] font-bold text-[#172B4D] tracking-tight leading-tight">
+                    {item.isAnimatedYear ? (
+                      <>
+                        {item.titlePrefix}
+                        <AnimatedYear target={1982} />
+                      </>
+                    ) : (
+                      item.title
+                    )}
+                  </h3>
                 </div>
-                <p className="mt-3 text-sm leading-relaxed text-[#172B4D]/75">
+
+                <div className="mt-4 text-xs font-semibold uppercase tracking-[0.08em] text-[#F28C28]">
+                  {item.subtitle}
+                </div>
+
+                <p className="mt-2 text-sm leading-relaxed text-[#172B4D]/75">
                   {item.detail}
                 </p>
               </motion.div>

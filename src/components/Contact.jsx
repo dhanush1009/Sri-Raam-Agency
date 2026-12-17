@@ -94,7 +94,7 @@ export default function Contact({ selectedCategory }) {
   return (
     <section
       id="contact"
-      className="py-16 sm:py-20 lg:py-24 bg-[#F8F5EF] border-t border-[#172B4D]/8"
+      className="py-10 sm:py-12 lg:py-14 bg-[#F8F5EF] border-t border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -116,24 +116,24 @@ export default function Contact({ selectedCategory }) {
           </p>
         </motion.div>
 
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
           {/* Left Side - Contact Information */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-5 flex flex-col justify-between rounded-3xl bg-[#172B4D] p-7 sm:p-9 text-white shadow-xl"
+            className="lg:col-span-5 flex flex-col justify-between rounded-3xl bg-[#172B4D] p-6 sm:p-7 text-white shadow-xl"
           >
-            <div className="space-y-7">
+            <div className="space-y-5">
               <div>
                 <BrandLogo variant="dark" size="md" />
-                <p className="mt-4 text-sm leading-relaxed text-white/80">
+                <p className="mt-3 text-sm leading-relaxed text-white/80">
                   {BRAND.tagline}
                 </p>
               </div>
 
-              <div className="space-y-5 border-t border-white/12 pt-6">
+              <div className="space-y-4 border-t border-white/12 pt-5">
                 {/* Phone Numbers */}
                 <div className="flex items-start gap-4">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F28C28]">
@@ -205,7 +205,7 @@ export default function Contact({ selectedCategory }) {
               </div>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-white/12">
+            <div className="mt-6 pt-5 border-t border-white/12">
               <a
                 href={getWhatsAppUrl()}
                 target="_blank"
@@ -224,10 +224,10 @@ export default function Contact({ selectedCategory }) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-7 rounded-3xl border border-[#172B4D]/10 bg-white p-7 sm:p-9 shadow-sm"
+            className="lg:col-span-7 rounded-3xl border border-[#172B4D]/10 bg-white p-6 sm:p-7 shadow-sm"
           >
-            <form onSubmit={handleSubmit} noValidate className="space-y-5">
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+            <form onSubmit={handleSubmit} noValidate className="space-y-4">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
                   <label
                     htmlFor="fullName"
@@ -242,11 +242,10 @@ export default function Contact({ selectedCategory }) {
                     value={form.fullName}
                     onChange={(e) => handleChange('fullName', e.target.value)}
                     placeholder="Enter your full name"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
-                      errors.fullName
-                        ? 'border-red-500 focus:ring-red-200'
-                        : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
-                    }`}
+                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.fullName
+                      ? 'border-red-500 focus:ring-red-200'
+                      : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
+                      }`}
                   />
                   {errors.fullName && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -270,11 +269,10 @@ export default function Contact({ selectedCategory }) {
                     value={form.phone}
                     onChange={(e) => handleChange('phone', e.target.value)}
                     placeholder="Enter 10-digit phone number"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
-                      errors.phone
-                        ? 'border-red-500 focus:ring-red-200'
-                        : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
-                    }`}
+                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.phone
+                      ? 'border-red-500 focus:ring-red-200'
+                      : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
+                      }`}
                   />
                   {errors.phone && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -285,7 +283,7 @@ export default function Contact({ selectedCategory }) {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
                   <label
                     htmlFor="email"
@@ -300,11 +298,10 @@ export default function Contact({ selectedCategory }) {
                     value={form.email}
                     onChange={(e) => handleChange('email', e.target.value)}
                     placeholder="you@example.com"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
-                      errors.email
-                        ? 'border-red-500 focus:ring-red-200'
-                        : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
-                    }`}
+                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.email
+                      ? 'border-red-500 focus:ring-red-200'
+                      : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
+                      }`}
                   />
                   {errors.email && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -351,11 +348,10 @@ export default function Contact({ selectedCategory }) {
                   value={form.message}
                   onChange={(e) => handleChange('message', e.target.value)}
                   placeholder="Tell us about the stationery items or quantities you need..."
-                  className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${
-                    errors.message
-                      ? 'border-red-500 focus:ring-red-200'
-                      : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
-                  }`}
+                  className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.message
+                    ? 'border-red-500 focus:ring-red-200'
+                    : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
+                    }`}
                 />
                 {errors.message && (
                   <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">

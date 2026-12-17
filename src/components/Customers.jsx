@@ -13,7 +13,7 @@ export default function Customers() {
   return (
     <section
       id="customers"
-      className="py-16 sm:py-20 lg:py-24 bg-[#F8F5EF] border-y border-[#172B4D]/8"
+      className="py-10 sm:py-12 lg:py-14 bg-[#F8F5EF] border-y border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -35,7 +35,7 @@ export default function Customers() {
           </p>
         </motion.div>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {CUSTOMER_SEGMENTS.map((segment, idx) => {
             const Icon = SEGMENT_ICONS[segment.iconName] || Building2
             return (
@@ -65,11 +65,11 @@ export default function Customers() {
                   </span>
                 </div>
 
-                <div className="flex flex-1 flex-col p-6">
-                  <h3 className="font-[Poppins] text-lg font-bold text-[#172B4D] leading-snug">
+                <div className="flex flex-1 flex-col p-5">
+                  <h3 className="font-[Poppins] text-lg font-bold text-[#172B4D] leading-snug sm:min-h-[3.25rem]">
                     {segment.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#172B4D]/75">
+                  <p className="mt-2 text-sm leading-relaxed text-[#172B4D]/75">
                     {segment.description}
                   </p>
                 </div>

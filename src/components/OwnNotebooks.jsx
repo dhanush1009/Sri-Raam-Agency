@@ -7,7 +7,7 @@ export default function OwnNotebooks() {
   return (
     <section
       id="own-notebooks"
-      className="py-16 sm:py-20 lg:py-24 bg-[#F8F5EF] border-y border-[#172B4D]/8"
+      className="py-10 sm:py-12 lg:py-14 bg-[#F8F5EF] border-y border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -45,7 +45,7 @@ export default function OwnNotebooks() {
           </div>
         </motion.div>
 
-        <div className="mt-10 grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           {OWN_NOTEBOOK_COLLECTION.map((notebook, idx) => (
             <motion.article
               key={notebook.id}
@@ -91,7 +91,7 @@ export default function OwnNotebooks() {
                 </div>
               </div>
 
-              <div className="flex flex-1 flex-col justify-between p-6">
+              <div className="flex flex-1 flex-col justify-between p-5">
                 <div>
                   <div className="flex items-center gap-1.5 text-xs font-semibold text-[#F28C28]">
                     <Tag className="h-3.5 w-3.5 shrink-0" />
@@ -165,7 +165,7 @@ export default function OwnNotebooks() {
           ))}
         </div>
 
-        <p className="mt-8 text-center text-xs text-[#172B4D]/60">
+        <p className="mt-6 text-center text-xs text-[#172B4D]/60">
           More own-brand notebook lines, photographs, and exact specifications can be
           added to <span className="font-mono font-semibold">OWN_NOTEBOOK_COLLECTION</span> in{' '}
           <span className="font-mono font-semibold">src/data/siteData.js</span>.

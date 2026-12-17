@@ -38,7 +38,7 @@ export default function WhyChooseUs() {
   return (
     <section
       id="why-choose-us"
-      className="py-16 sm:py-20 lg:py-24 bg-white"
+      className="py-10 sm:py-12 lg:py-14 bg-white"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -60,7 +60,7 @@ export default function WhyChooseUs() {
           </p>
         </motion.div>
 
-        <div className="mt-12 flex flex-wrap justify-center gap-6">
+        <div className="mt-8 flex flex-wrap justify-center gap-5">
           {FEATURES.map((feature, idx) => {
             const Icon = feature.icon
             return (
@@ -70,16 +70,16 @@ export default function WhyChooseUs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.07 }}
-                className="group w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl border border-[#172B4D]/10 bg-[#F8F5EF]/60 p-7 shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg hover:border-[#F28C28]/45"
+                className="group w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.85rem)] rounded-2xl border border-[#172B4D]/10 bg-[#F8F5EF]/60 p-5 sm:p-6 shadow-2xs transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-lg hover:border-[#F28C28]/45"
               >
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#172B4D] text-[#F28C28] transition-all duration-300 group-hover:bg-[#F28C28] group-hover:text-white group-hover:scale-105">
                   <Icon className="h-6 w-6" strokeWidth={1.8} />
                 </div>
 
-                <h3 className="mt-5 font-[Poppins] text-lg font-bold text-[#172B4D]">
+                <h3 className="mt-5 font-[Poppins] text-[17px] xl:text-lg font-bold text-[#172B4D] leading-snug sm:min-h-[3rem] flex items-start">
                   {feature.title}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#172B4D]/75">
+                <p className="mt-2 text-sm leading-relaxed text-[#172B4D]/75">
                   {feature.description}
                 </p>
               </motion.div>

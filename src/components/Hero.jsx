@@ -20,10 +20,10 @@ export default function Hero() {
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
-      {/* Black Opacity Scrim for Text Contrast */}
+      {/* Light Black Opacity Scrim for Text Legibility */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/55 to-black/30"
+        className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-black/10"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -34,19 +34,19 @@ export default function Hero() {
           className="max-w-3xl space-y-5"
         >
           {/* Compact, refined Since 1982 heritage pill */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#F28C28]/45 bg-black/50 px-3 py-1 backdrop-blur-sm">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#F28C28]/45 bg-black/40 px-3 py-1 backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-[#F28C28]" />
             <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/95">
               Est. 1982 &bull; Hosur
             </span>
           </div>
 
-          <h1 className="font-[Poppins] text-3xl sm:text-4xl lg:text-5xl xl:text-[3.35rem] font-bold tracking-tight !text-white leading-[1.15]">
+          <h1 className="font-[Poppins] text-3xl sm:text-4xl lg:text-5xl xl:text-[3.35rem] font-bold tracking-tight !text-white leading-[1.15] drop-shadow-sm">
             Complete Wholesale &amp; Retail{' '}
             <span className="text-[#F28C28]">Stationery Supply</span>.
           </h1>
 
-          <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-white/90">
+          <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-white/95 drop-shadow-xs">
             Supplying schools, corporate offices, businesses, and everyday shoppers
             with notebooks, paper products, writing instruments, and customized
             company stationery under one roof.
@@ -65,7 +65,7 @@ export default function Hero() {
             <a
               href="#contact"
               onClick={(e) => scrollToSection(e, 'contact')}
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/40 bg-white/10 px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:bg-white hover:text-[#172B4D] hover:border-white hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/40 bg-black/25 px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:bg-white hover:text-[#172B4D] hover:border-white hover:-translate-y-0.5"
             >
               <PhoneCall className="h-4 w-4" />
               <span>Request a Quote</span>

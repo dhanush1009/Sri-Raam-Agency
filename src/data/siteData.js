@@ -46,7 +46,6 @@ export const NAV_LINKS = [
   { id: 'own-notebooks', label: 'Notebooks' },
   { id: 'why-choose-us', label: 'Why Us' },
   { id: 'customers', label: 'Customers' },
-  { id: 'team', label: 'Team' },
 ]
 
 export const PRODUCT_CATEGORIES = [
@@ -248,37 +247,6 @@ export const CUSTOMER_SEGMENTS = [
     image: '/images/cat-paper.jpg',
     alt: 'Bulk stacks of white copier paper reams and coloured paper bundles for wholesale buyers',
     iconName: 'Boxes',
-  },
-]
-
-// Editable Team Members array — add actual employee photographs, names, designations, and short bios
-export const TEAM_MEMBERS = [
-  {
-    id: 'team-01',
-    slotLabel: 'Leadership / Management',
-    name: '[Team Member Name]',
-    designation: '[Designation — e.g. Proprietor / Managing Partner]',
-    description:
-      'Editable profile placeholder. Add a brief introduction covering experience in stationery supply and customer relations at Sri Raam Agency.',
-    photo: null, // Replace null with '/images/team-1.jpg'
-  },
-  {
-    id: 'team-02',
-    slotLabel: 'Wholesale & Institutional Sales',
-    name: '[Team Member Name]',
-    designation: '[Designation — e.g. Wholesale & Corporate Coordinator]',
-    description:
-      'Editable profile placeholder. Add details about handling bulk school orders, corporate accounts, and customized company stationery requests.',
-    photo: null, // Replace null with '/images/team-2.jpg'
-  },
-  {
-    id: 'team-03',
-    slotLabel: 'Retail Counter & Inventory',
-    name: '[Team Member Name]',
-    designation: '[Designation — e.g. Store Operations & Customer Support]',
-    description:
-      'Editable profile placeholder. Add details about assisting walk-in shoppers and managing daily product availability.',
-    photo: null, // Replace null with '/images/team-3.jpg'
   },
 ]
 

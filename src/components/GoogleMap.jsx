@@ -6,7 +6,7 @@ export default function GoogleMap() {
   return (
     <section
       aria-label="Store Location Map"
-      className="py-9 sm:py-11 bg-white border-t border-[#172B4D]/8"
+      className="py-9 sm:py-11 bg-[#F8F5EF] border-t border-[#172B4D]/8"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div

@@ -8,7 +8,6 @@ import ProductCategories from './components/ProductCategories'
 import OwnNotebooks from './components/OwnNotebooks'
 import WhyChooseUs from './components/WhyChooseUs'
 import Customers from './components/Customers'
-import Team from './components/Team'
 import Contact from './components/Contact'
 import GoogleMap from './components/GoogleMap'
 import Footer from './components/Footer'
@@ -61,7 +60,6 @@ export default function App() {
         <OwnNotebooks />
         <WhyChooseUs />
         <Customers />
-        <Team />
         <Contact selectedCategory={selectedCategory} />
         <GoogleMap />
       </main>

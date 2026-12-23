@@ -94,7 +94,7 @@ export default function Contact({ selectedCategory }) {
   return (
     <section
       id="contact"
-      className="py-10 sm:py-12 lg:py-14 bg-[#F8F5EF] border-t border-[#172B4D]/8"
+      className="py-10 sm:py-12 lg:py-14 bg-white"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -224,7 +224,7 @@ export default function Contact({ selectedCategory }) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-7 rounded-3xl border border-[#172B4D]/10 bg-white p-6 sm:p-7 shadow-sm"
+            className="lg:col-span-7 rounded-3xl border border-[#172B4D]/10 bg-[#F8F5EF]/65 p-6 sm:p-7 shadow-sm"
           >
             <form onSubmit={handleSubmit} noValidate className="space-y-4">
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -242,7 +242,7 @@ export default function Contact({ selectedCategory }) {
                     value={form.fullName}
                     onChange={(e) => handleChange('fullName', e.target.value)}
                     placeholder="Enter your full name"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.fullName
+                    className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${errors.fullName
                       ? 'border-red-500 focus:ring-red-200'
                       : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
                       }`}
@@ -269,7 +269,7 @@ export default function Contact({ selectedCategory }) {
                     value={form.phone}
                     onChange={(e) => handleChange('phone', e.target.value)}
                     placeholder="Enter 10-digit phone number"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.phone
+                    className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${errors.phone
                       ? 'border-red-500 focus:ring-red-200'
                       : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
                       }`}
@@ -298,7 +298,7 @@ export default function Contact({ selectedCategory }) {
                     value={form.email}
                     onChange={(e) => handleChange('email', e.target.value)}
                     placeholder="you@example.com"
-                    className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.email
+                    className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${errors.email
                       ? 'border-red-500 focus:ring-red-200'
                       : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
                       }`}
@@ -323,7 +323,7 @@ export default function Contact({ selectedCategory }) {
                     name="enquiryType"
                     value={form.enquiryType}
                     onChange={(e) => handleChange('enquiryType', e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-[#172B4D]/15 bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] focus:bg-white focus:border-[#F28C28] focus:outline-none focus:ring-2 focus:ring-[#F28C28]/20"
+                    className="mt-1.5 w-full rounded-xl border border-[#172B4D]/15 bg-white px-4 py-3 text-sm text-[#172B4D] focus:border-[#F28C28] focus:outline-none focus:ring-2 focus:ring-[#F28C28]/20"
                   >
                     <option value="Wholesale">Wholesale</option>
                     <option value="Retail">Retail</option>
@@ -348,7 +348,7 @@ export default function Contact({ selectedCategory }) {
                   value={form.message}
                   onChange={(e) => handleChange('message', e.target.value)}
                   placeholder="Tell us about the stationery items or quantities you need..."
-                  className={`mt-1.5 w-full rounded-xl border bg-[#F8F5EF]/50 px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:bg-white focus:outline-none focus:ring-2 ${errors.message
+                  className={`mt-1.5 w-full rounded-xl border bg-white px-4 py-3 text-sm text-[#172B4D] placeholder:text-[#172B4D]/40 focus:outline-none focus:ring-2 ${errors.message
                     ? 'border-red-500 focus:ring-red-200'
                     : 'border-[#172B4D]/15 focus:border-[#F28C28] focus:ring-[#F28C28]/20'
                     }`}

@@ -11,19 +11,19 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-[#0F1D36] pt-14 pb-20 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28"
+      className="relative overflow-hidden bg-black pt-14 pb-20 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28"
     >
-      {/* Realistic Stationery Flat-Lay Backdrop */}
+      {/* Home Hero Store Interior Backdrop */}
       <img
-        src="/images/hero-stationery.jpg"
-        alt="Notebooks, pens, pencils, office folders, stapler, and paper supplies on a desk at Sri Raam Agency"
+        src="/images/home-hero.jpg"
+        alt="Stationery shop interior with shelves of notebooks, pens, school supplies, and wooden counter at Sri Raam Agency"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
-      {/* Deep Navy Gradient Scrim for Legibility */}
+      {/* Black Opacity Scrim for Text Contrast */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-r from-[#0F1D36]/92 via-[#0F1D36]/78 to-[#0F1D36]/45"
+        className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/55 to-black/30"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -34,7 +34,7 @@ export default function Hero() {
           className="max-w-3xl space-y-5"
         >
           {/* Compact, refined Since 1982 heritage pill */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#F28C28]/45 bg-[#0F1D36]/65 px-3 py-1 backdrop-blur-sm">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#F28C28]/45 bg-black/50 px-3 py-1 backdrop-blur-sm">
             <span className="h-1.5 w-1.5 rounded-full bg-[#F28C28]" />
             <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/95">
               Est. 1982 &bull; Hosur
